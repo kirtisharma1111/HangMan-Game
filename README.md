@@ -1,16 +1,120 @@
-# React + Vite
+🎯 Hangman Game (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive word guessing (Hangman) game built using React.js.
+Test your vocabulary and guessing skills — try to find the hidden word before you run out of attempts!
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🎮 Classic Hangman gameplay
 
-## React Compiler
+🔠 Letter buttons for easy guessing
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+💬 Masked word display that reveals letters as you guess
 
-## Expanding the ESLint configuration
+❌ Tracks used letters and remaining attempts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+💡 Displays win/lose message at the end
+
+📱 Responsive design — works well on all screen sizes
+
+⚛️ Built entirely using React hooks and components
+
+🧩 Tech Stack
+Category	Technology
+Frontend Framework	React.js
+Routing	React Router
+Styling	CSS (custom styles)
+Icons (optional)	Font Awesome
+📂 Folder Structure
+hangman-react/
+│
+├── src/
+│   ├── Components/
+│   │   ├── MaskedText/
+│   │   │   └── MaskedText.jsx
+│   │   ├── LetterButtons/
+│   │   │   └── LetterButtons.jsx
+│   │   └── ...
+│   │
+│   ├── Pages/
+│   │   ├── Home.jsx
+│   │   └── PlayGame.jsx
+│   │
+│   ├── App.js
+│   ├── index.js
+│   └── styles/
+│       └── App.css
+│
+├── public/
+│   ├── index.html
+│   └── ...
+│
+└── package.json
+
+⚙️ Installation & Setup
+
+Follow these steps to run the project locally:
+
+Clone the repository
+
+git clone https://github.com/your-username/hangman-react.git
+
+
+Navigate into the project directory
+
+cd hangman-react
+
+
+Install dependencies
+
+npm install
+
+
+Run the app
+
+npm start
+
+
+Open http://localhost:3000
+ in your browser to play the game 🎉
+
+🕹️ How to Play
+
+A random word is selected automatically.
+
+Click on the letters to guess.
+
+Correct guesses reveal letters in the word.
+
+Incorrect guesses reduce your remaining attempts.
+
+Win the game by guessing all letters before your chances run out!
+
+📸 Screenshots (Optional)
+
+Add screenshots of your UI here to make your README more visual.
+Example:
+
+![Home Screen](screenshots/home.png)
+![Gameplay Screen](screenshots/play.png)
+
+💡 Future Enhancements
+
+🧠 Add multiple difficulty levels (easy, medium, hard)
+
+🔊 Add sound effects for correct/incorrect guesses
+
+🌈 Add animations for win/lose states
+
+🌐 Add category-based word selection (e.g., animals, movies, etc.)
+
+💾 Save high scores using local storage
+
+👩‍💻 Author
+
+Kirti Sharma
+💼 https://www.linkedin.com/in/kirtis1303/
+
+🪪 License
+
+This project is licensed under the MIT License — you are free to use, modify, and distribute it.
