@@ -17,6 +17,7 @@ function TextInputForm({handleFormSubmit,handleTextInputChange,value,inputType,s
                 <Button
                 styleType="warning"
                 text={inputType==='password'?'Show':'Hide'}
+                buttonType="button"
                 onClickHandler={()=>setInputType(inputType==='password'?'text':'password')}
                 />
             </div>

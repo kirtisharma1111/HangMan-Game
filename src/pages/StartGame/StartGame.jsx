@@ -3,8 +3,9 @@ import TextInputFormContainer from "../../Components/TextInputForm/TextInputForm
 
 function StartGame(){
     const navigate = useNavigate();
-    function handleSubmit(){
-        navigate('/play');
+    function handleSubmit(value){
+        // if (!value) return;
+        navigate('/play',{state: {wordSelected: value}});
     }
     return(
         <div>
